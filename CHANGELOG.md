@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 (2026-12-31)
+
+- With a screen reader on, the app now speaks up when the angle matches, during the self-timer, when the zoom is restored and when a photo is saved.
+
 ## 1.1.0 (2026-12-31)
 
 - New PDF job report: dates, notes and every photo, ready to send to a client.
