@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.3 (2027-01-01)
+
+- Photos added from your album keep the time they were taken in the report. If a photo has none, the report says when it was added.
+- Labels and dates switch on and off separately, in timeline videos too.
+- Jobs with many photos export more reliably, and you are told if a photo cannot be read instead of it going missing.
+- Aligning by hand no longer leaves blank edges, and the preview updates as soon as auto align is done.
+- The self-timer stops when you switch to another app, and the free export of a new day is there right after midnight.
+
 ## 1.1.1 (2026-12-31)
 
 - With a screen reader on, the app now speaks up when the angle matches, during the self-timer, when the zoom is restored and when a photo is saved.
